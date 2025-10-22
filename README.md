@@ -1,7 +1,13 @@
 <h1 align="center">Hi 👋, I'm Tejasri Mundrika</h1>
-<h3 align="center">I'm Mundrika Tejasri, a passionate B.Tech student from India interested in technology and innovation. I work with Java, Python, HTML, and JavaScript, focusing on building practical and efficient solutions. I'm also exploring Machine Learning and Web Development. I love learning new tools and applying them to solve real-world problems.</h3>
+<h3 align="center">I'm a passionate B.Tech student from India interested in technology and innovation. I work with Java, Python, HTML, and JavaScript, focusing on building practical and efficient solutions. I’m also exploring Machine Learning, Web Development, and Cloud Technologies to solve real-world problems.</h3>
+
+- 🔭 I’m currently working on **Liver Disease Analysis**
 
 - 🌱 I’m currently learning **MultiCloud DevOps**
+
+- 👯 I’m looking to collaborate on **Pathole Detection Helmet**
+
+- 💬 Ask me about **Java, Python, HTML, CSS, JavaScript, Cloud Technologies, and Machine Learning**
 
 - 📫 How to reach me **mundrikatejasrichinnu@gmail.com**
 
